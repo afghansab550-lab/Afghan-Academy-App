@@ -1,0 +1,53 @@
+package com.example.data
+
+import com.example.model.PashtoLetter
+
+object CurriculumPashtoAlphabet {
+  val letters: List<PashtoLetter> =
+    listOf(
+      PashtoLetter("ps_01", 1, "ا", "الف", "Alif", "aa (a)", "انار", "Pomegranate", "A-naar", "pomegranate"),
+      PashtoLetter("ps_02", 2, "ب", "بې", "Be", "b", "بادرنګ", "Cucumber", "Baad-rang", "cucumber"),
+      PashtoLetter("ps_03", 3, "پ", "پې", "Pe", "p", "پتنګ", "Butterfly", "Pa-tang", "butterfly"),
+      PashtoLetter("ps_04", 4, "ت", "تې", "Te", "t (soft)", "توپ", "Ball", "Top", "ball"),
+      PashtoLetter("ps_05", 5, "ټ", "ټې", "Tte", "ṭ (retroflex t)", "ټوکرۍ", "Basket", "To-krai", "basket"),
+      PashtoLetter("ps_06", 6, "ث", "ثې", "Se", "s", "ثمر", "Fruit", "Sa-mar", "fruit_bowl"),
+      PashtoLetter("ps_07", 7, "ج", "جیم", "Jeem", "j", "جام", "Cup", "Jaam", "cup"),
+      PashtoLetter("ps_08", 8, "چ", "چې", "Che", "ch", "چرګ", "Rooster", "Cherg", "bird"),
+      PashtoLetter("ps_09", 9, "ح", "حې", "He", "h", "حلوا", "Sweet Halwa", "Hal-wa", "cake"),
+      PashtoLetter("ps_10", 10, "خ", "خې", "Khe", "kh", "خټکی", "Melon", "Kha-ta-kai", "watermelon"),
+      PashtoLetter("ps_11", 11, "ځ", "ځې", "Dze", "dz", "ځنګل", "Forest", "Dzan-gal", "tree"),
+      PashtoLetter("ps_12", 12, "څ", "څې", "Tse", "ts", "څراغ", "Lamp", "Tsa-ragh", "lamp"),
+      PashtoLetter("ps_13", 13, "د", "دال", "Daal", "d (soft)", "دروازه", "Door", "Dar-wa-za", "door"),
+      PashtoLetter("ps_14", 14, "ډ", "ډال", "Ddaal", "ḍ (retroflex d)", "ډول", "Drum", "Dol", "drum"),
+      PashtoLetter("ps_15", 15, "ذ", "ذال", "Zaal", "z", "ذره", "Spark", "Zar-ra", "star"),
+      PashtoLetter("ps_16", 16, "ر", "رې", "Re", "r", "رڼا", "Light", "Ra-na", "sun"),
+      PashtoLetter("ps_17", 17, "ړ", "ړې", "Rre", "ṛ (retroflex r)", "زړه", "Heart", "Zra", "heart"),
+      PashtoLetter("ps_18", 18, "ز", "زې", "Ze", "z", "زمری", "Lion", "Zma-ray", "lion"),
+      PashtoLetter("ps_19", 19, "ژ", "ژې", "Zhe", "zh (like measure)", "ژمی", "Winter", "Zha-may", "snow"),
+      PashtoLetter("ps_20", 20, "ږ", "ږې", "Gze / Zge", "g / zh", "ږلۍ", "Hailstone", "Zha-lai", "rain"),
+      PashtoLetter("ps_21", 21, "س", "سین", "Seen", "s", "سهار", "Morning", "Sa-har", "sun"),
+      PashtoLetter("ps_22", 22, "ش", "شین", "Sheen", "sh", "شیدې", "Milk", "Shee-day", "milk"),
+      PashtoLetter("ps_23", 23, "ښ", "ښېن", "Kheen / Sheen", "kh / sh", "ښوونځی", "School", "Sho-wan-zay", "school"),
+      PashtoLetter("ps_24", 24, "ص", "صاد", "Saad", "s", "صابون", "Soap", "Sa-boon", "soap"),
+      PashtoLetter("ps_25", 25, "ض", "ضاد", "Zaad", "z", "ضیا", "Bright Light", "Zi-aa", "sun"),
+      PashtoLetter("ps_26", 26, "ط", "طوې", "Toe", "t", "طوطي", "Parrot", "To-ti", "bird"),
+      PashtoLetter("ps_27", 27, "ظ", "ظوې", "Zoe", "z", "ظرف", "Bowl", "Zarf", "cup"),
+      PashtoLetter("ps_28", 28, "ع", "عین", "Ain", "a / aa", "عینکې", "Glasses", "Ai-na-kay", "glasses"),
+      PashtoLetter("ps_29", 29, "غ", "غین", "Ghain", "gh", "غر", "Mountain", "Ghar", "mountain"),
+      PashtoLetter("ps_30", 30, "ف", "فې", "Fe", "f", "فیل", "Elephant", "Feel", "elephant"),
+      PashtoLetter("ps_31", 31, "ق", "قاف", "Qaaf", "q", "قلم", "Pen", "Qa-lam", "pen"),
+      PashtoLetter("ps_32", 32, "ک", "کاف", "Kaaf", "k", "کتاب", "Book", "Ki-taab", "book"),
+      PashtoLetter("ps_33", 33, "ګ", "ګاف", "Gaaf", "g", "ګل", "Flower", "Gul", "flower"),
+      PashtoLetter("ps_34", 34, "ل", "لام", "Laam", "l", "لمر", "Sun", "Lmar", "sun"),
+      PashtoLetter("ps_35", 35, "م", "میم", "Meem", "m", "مڼه", "Apple", "Ma-na", "apple"),
+      PashtoLetter("ps_36", 36, "ن", "نون", "Noon", "n", "نارنج", "Orange", "Na-ranj", "orange"),
+      PashtoLetter("ps_37", 37, "ڼ", "ڼون", "Nnoon", "ṇ (retroflex n)", "پاڼه", "Leaf", "Paa-na", "leaf"),
+      PashtoLetter("ps_38", 38, "و", "واو", "Waaw", "w / o / u", "ونه", "Tree", "Wa-na", "tree"),
+      PashtoLetter("ps_39", 39, "ه", "هې", "He", "h / a", "هوسۍ", "Deer", "Ho-sai", "deer"),
+      PashtoLetter("ps_40", 40, "ی", "نارینه یې", "Narina Ye", "y / ay", "یخ", "Ice", "Yakh", "snow"),
+      PashtoLetter("ps_41", 41, "ي", "څرګنده یې", "Tsarganda Ye", "ee", "کیلي", "Key", "Kee-li", "key"),
+      PashtoLetter("ps_42", 42, "ې", "اوږده یې", "Ogda Ye", "e (like bed)", "مېز", "Table", "Mez", "table"),
+      PashtoLetter("ps_43", 43, "ۍ", "ښځینه یې", "Shadzina Ye", "ai", "سپوږمۍ", "Moon", "Spozh-mai", "moon"),
+      PashtoLetter("ps_44", 44, "ئ", "فعلي یې", "Feeli Ye", "ai (plural)", "چائ", "Tea", "Chai", "cup"),
+    )
+}

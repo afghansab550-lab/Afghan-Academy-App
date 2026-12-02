@@ -1,0 +1,6 @@
+{
+  "name": "Afghan Academy",
+  "description": "A colorful bilingual Pashto and English offline educational app for children aged 3 to 12 by Zia Ahmad Afghan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
